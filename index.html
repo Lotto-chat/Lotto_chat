@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Lotto Chat</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎲 Lotto Chat</h1>
+<p>Play • Chat • Win</p>
+
+</header>
+
+<div class="container">
+
+<div class="wallet">
+
+<h3>Wallet Balance</h3>
+
+<p>$<span id="balance">100</span></p>
+
+</div>
+
+<h2>Login</h2>
+
+<input id="username" placeholder="Enter username">
+
+<button onclick="login()">Login</button>
+
+<h2>Buy Lottery Ticket ($10)</h2>
+
+<button onclick="buyTicket()">Buy Ticket</button>
+
+<div class="ticket">
+
+<h3>Your Numbers</h3>
+
+<div id="numbers">-</div>
+
+</div>
+
+<h2>Draw Winning Numbers</h2>
+
+<button onclick="drawWinning()">Draw</button>
+
+<div class="ticket">
+
+<h3>Winning Numbers</h3>
+
+<div id="winning">-</div>
+
+</div>
+
+<h2>Check Result</h2>
+
+<button onclick="checkWin()">Check Result</button>
+
+<p id="result"></p>
+
+<div class="chat">
+
+<h3>💬 Lotto Chat</h3>
+
+<div id="messages"></div>
+
+<input id="messageInput" placeholder="Type message">
+
+<button onclick="sendMessage()">Send</button>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Lotto Chat</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
